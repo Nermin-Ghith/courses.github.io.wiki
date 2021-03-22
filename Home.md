@@ -8,7 +8,7 @@ git status
 
 git commit -m "upload my project"
 
-git config .. global user.email ""
+git config --global user.email ""
 
 git config --global user.name""
 
